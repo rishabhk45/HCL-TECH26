@@ -48,8 +48,8 @@ SRS_MARKDOWN = f"""# Software Requirements Specification (SRS)
 | **Project Title** | {PROJECT_TITLE} |
 | **Organization / Track** | HCL Tech Project Submission |
 | **GitHub Repository Link** | {GITHUB_URL} |
-| **Team / Student Name(s)** | `[Add from Excel right corner]` |
-| **Roll Number / Student ID(s)** | `[Add from Excel right corner]` |
+| **Team / Student Name(s)** | **RISHABH KANSAL** |
+| **Roll Number / Student ID(s)** | **2500320100917** |
 | **Institution / Department / Batch** | `[Add from Excel right corner]` |
 | **Faculty / Industry Mentor** | `[Add from Excel right corner]` |
 | **Submission ID / Group No.** | `[Add from Excel right corner]` |
@@ -435,8 +435,8 @@ def build_docx():
             ["Git Clone URL", REPO_CLONE_URL],
             ["Technology Stack", "Python 3.14, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Scikit-learn, Streamlit, Power BI, Jupyter"],
             ["Dataset Scale", "15,042 raw → 14,926 cleaned synthetic encounters (8,088 unique patients)"],
-            ["Team / Student Name(s)", "[Insert from right corner of HCL Tech Excel file]"],
-            ["Roll No. / Student ID(s)", "[Insert from right corner of HCL Tech Excel file]"],
+            ["Team / Student Name", "RISHABH KANSAL"],
+            ["Roll No. / Student ID", "2500320100917"],
             ["Department / Batch / Mentor", "[Insert from right corner of HCL Tech Excel file]"],
             ["Submission ID / Extra Notes", "[Insert any remaining details from Excel right corner]"],
         ],

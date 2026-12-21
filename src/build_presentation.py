@@ -220,10 +220,10 @@ def build_presentation():
     add_text(s, 1.2, 5.42, 5.6, 1.05,
              f"Date: {DATE_STR}\nGitHub: {GITHUB_URL}\nStack: Python • Pandas • Scikit-learn • Streamlit • Power BI • Jupyter",
              size=12, color=WHITE)
-    add_text(s, 7.1, 5.05, 5.0, 0.35, "TEAM DETAILS (FROM EXCEL RIGHT CORNER)", size=10.5, color=TEAL_LIGHT, bold=True)
+    add_text(s, 7.1, 5.05, 5.0, 0.35, "SUBMITTED BY", size=10.5, color=TEAL_LIGHT, bold=True)
     add_text(s, 7.1, 5.42, 5.0, 1.05,
-             "Name(s): [Add from Excel file]\nRoll No. / ID: [Add from Excel file]\nBatch / Mentor: [Add from Excel file]",
-             size=12, color=RGBColor(0xE2, 0xE8, 0xF0))
+             "Name: RISHABH KANSAL\nRoll No.: 2500320100917\nTrack: HCL Tech Project Submission",
+             size=12.5, color=RGBColor(0xE2, 0xE8, 0xF0), bold=True)
 
     # ==================== SLIDE 2: PROBLEM STATEMENT & OBJECTIVES ====================
     s = prs.slides.add_slide(blank)

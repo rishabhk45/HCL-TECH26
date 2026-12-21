@@ -34,6 +34,7 @@ def build_notebook() -> nbf.NotebookNode:
 # Patient Readmission Analysis – Healthcare Intelligence System
 ## End-to-End Exploratory Data Analysis, Statistical Validation & Predictive Modeling
 
+- **Submitted By:** **RISHABH KANSAL** (Roll No.: **2500320100917**)
 - **Project Type:** HCL Tech Data Analytics Capstone Submission
 - **GitHub Repository:** [https://github.com/rishabhk45/HCL-TECH26](https://github.com/rishabhk45/HCL-TECH26)
 - **Dataset:** Synthetic hospital encounter dataset (`15,042` raw / `14,926` cleaned encounters, `8,088` unique patients) modeled on the schema and clinical structure of the UCI Diabetes 130-US Hospitals dataset.

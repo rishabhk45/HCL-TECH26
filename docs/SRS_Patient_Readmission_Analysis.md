@@ -17,8 +17,8 @@
 | **Project Title** | Patient Readmission Analysis – Healthcare Intelligence System |
 | **Organization / Track** | HCL Tech Project Submission |
 | **GitHub Repository Link** | https://github.com/rishabhk45/HCL-TECH26 |
-| **Team / Student Name(s)** | `[Add from Excel right corner]` |
-| **Roll Number / Student ID(s)** | `[Add from Excel right corner]` |
+| **Team / Student Name(s)** | **RISHABH KANSAL** |
+| **Roll Number / Student ID(s)** | **2500320100917** |
 | **Institution / Department / Batch** | `[Add from Excel right corner]` |
 | **Faculty / Industry Mentor** | `[Add from Excel right corner]` |
 | **Submission ID / Group No.** | `[Add from Excel right corner]` |
